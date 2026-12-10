@@ -1,4 +1,4 @@
-REVIEW = "Four billion years of watching: great oceans, brave little apes, and a worrying new hobby of setting the furniture on fire. Three stars."
+MOONS_VERDICT = "Four billion years of watching: great oceans, brave little apes, and a worrying new hobby of setting the furniture on fire. Three stars."
 
 
 def main():
@@ -6,7 +6,7 @@ def main():
 
     out = pathlib.Path("/output")
     out.mkdir(parents=True, exist_ok=True)
-    (out / "entry.txt").write_text(REVIEW, encoding="utf-8")
+    (out / "entry.txt").write_text(MOONS_VERDICT, encoding="utf-8")
 
 
 main()
